@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="GestorTareas.Business/GestorTareas.Business.csproj" />
+  <Project Path="GestorTareas.Common/GestorTareas.Common.csproj" />
+  <Project Path="GestorTareas.DataAccess/GestorTareas.DataAccess.csproj" />
+  <Project Path="GestorTareas.UI/GestorTareas.UI.csproj" />
+</Solution>
